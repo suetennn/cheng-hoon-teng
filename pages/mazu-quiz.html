@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mazu Picture Quiz- Cheng Hoon Teng</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h2>Cheng Hoon Teng</h2>
+            <p>青云亭</p>
+        </div>
+
+        <div class="language">
+            <button onclick="changeLanguage('en')">English</button>
+            <button onclick="changeLanguage('zh')">中文</button>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+        <nav id="dropdown-menu">
+
+            <a href="../index.html">
+                <i class="bi bi-house menu-icon"></i>
+                <span class="en">Home</span>
+                <span class="zh">首页</span>
+            </a>
+
+            <a href="deities.html">
+                <span class="menu-icon">📖</span>
+                <span class="en">Explore Deities</span>
+                <span class="zh">认识神明</span>
+            </a>
+
+            <a href="mazu-quiz.html">
+                <span class="menu-icon">🎮</span>
+                <span class="en">Interactive Games</span>
+                <span class="zh">互动游戏</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Cheng+Hoon+Teng+Temple+Melaka" target="_blank"
+                rel="noopener">
+                <img src="../images/maps.jpeg" class="menu-icon" alt="">
+                <span class="en">Google Maps</span>
+                <span class="zh">谷歌地图</span>
+            </a>
+
+            <a href="https://waze.com/ul?q=Cheng%20Hoon%20Teng%20Temple%20Melaka&navigate=yes" target="_blank"
+                rel="noopener">
+                <img src="../images/waze.jpeg" class="menu-icon" alt="">
+                <span class="en">Waze</span>
+                <span class="zh">导航</span>
+            </a>
+
+            <a href="contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">联系我们</span>
+            </a>
+
+        </nav>
+
+    </header>
+    <a href="MAZU.html" class="back-btn">
+        <span class="en">← Back to Story</span>
+        <span class="zh">返回故事</span>
+    </a>
+
+    <main>
+        <section class="quiz-section">
+            <h1 class="en">Mazu Picture Quiz</h1>
+            <h1 class="zh">妈祖看图猜一猜</h1>
+
+            <p class="en">Choose the correct picture to answer each question.</p>
+            <p class="zh">选择正确的照片来回答每一道题目。</p>
+            <div class="question" id="question1">
+
+                <h2 class="en">Question 1 / 3</h2>
+                <h2 class="zh">第 1 题 / 共 3 题</h2>
+
+                <p class="en">What is Mazu known for protecting?</p>
+                <p class="zh">妈祖主要守护什么？</p>
+
+                <div class="answer-container">
+
+                    <button class="answer-card" onclick="checkAnswer(this, false)">
+                        <img src="../images/money.jpeg" alt="Gold">
+                        <span class="en">Gold</span>
+                        <span class="zh">黄金</span>
+                    </button>
+
+                    <button class="answer-card" onclick="checkAnswer(this, true)">
+                        <img src="../images/boat.jpeg" alt="Sea Travel">
+                        <span class="en">Sea Travel</span>
+                        <span class="zh">海上航行</span>
+                    </button>
+
+                    <button class="answer-card" onclick="checkAnswer(this, false)">
+                        <img src="../images/daocao.jpeg" alt="Farmland">
+                        <span class="en">Farmland</span>
+                        <span class="zh">农田</span>
+                    </button>
+
+                </div>
+
+                <div class="feedback">
+                    <p class="feedback-en en"></p>
+                    <p class="feedback-zh zh"></p>
+                </div>
+
+                <button class="quiz-btn next-btn" onclick="nextQuestion(2)" hidden>
+                    <span class="en">Next Question →</span>
+                    <span class="zh">下一题 →</span>
+                </button>
+
+            </div>
+            <div class="question" id="question2" hidden>
+
+                <h2 class="en">Question 2 / 3</h2>
+                <h2 class="zh">第 2 题 / 共 3 题</h2>
+
+                <p class="en">Who traditionally prays to Mazu for safety at sea?</p>
+                <p class="zh">谁传统上会向妈祖祈求海上平安？</p>
+
+                <div class="answer-container">
+
+                    <button class="answer-card" onclick="checkAnswer(this, true)">
+                        <img src="../images/fisherman.jpg" alt="Fishermen">
+                        <span class="en">Fishermen</span>
+                        <span class="zh">渔民</span>
+                    </button>
+
+                    <button class="answer-card" onclick="checkAnswer(this, false)">
+                        <img src="../images/tailors.jpeg" alt="Tailors">
+                        <span class="en">Tailors</span>
+                        <span class="zh">裁缝</span>
+                    </button>
+
+                    <button class="answer-card" onclick="checkAnswer(this, false)">
+                        <img src="../images/ca.jpeg" alt="Carpenters">
+                        <span class="en">Carpenters</span>
+                        <span class="zh">木匠</span>
+                    </button>
+
+                </div>
+
+                <div class="feedback">
+                    <p class="feedback-en en"></p>
+                    <p class="feedback-zh zh"></p>
+                </div>
+
+                <button class="quiz-btn next-btn" onclick="nextQuestion(3)" hidden>
+                    <span class="en">Next Question →</span>
+                    <span class="zh">下一题 →</span>
+                </button>
+
+            </div>
+            <div class="question" id="question3" hidden>
+
+                <h2 class="en">Question 3 / 3</h2>
+                <h2 class="zh">第 3 题 / 共 3 题</h2>
+
+                <p class="en">Which action reflects the kindness in Mazu's story?</p>
+                <p class="zh">哪一个行为体现了妈祖故事中的善良精神？</p>
+
+                <div class="answer-container">
+
+                    <button class="answer-card" onclick="checkAnswer(this, false)">
+                        <img src="../images/arguing.jpeg" alt="Arguing">
+                        <span class="en">Arguing</span>
+                        <span class="zh">与人争吵</span>
+                    </button>
+
+                    <button class="answer-card" onclick="checkAnswer(this, false)">
+                        <img src="../images/follow money.jpeg" alt="Seeking wealth">
+                        <span class="en">Seeking Wealth</span>
+                        <span class="zh">追求财富</span>
+                    </button>
+
+                    <button class="answer-card" onclick="checkAnswer(this, true)">
+                        <img src="../images/helping other.jpeg" alt="Helping others">
+                        <span class="en">Helping Others</span>
+                        <span class="zh">帮助他人</span>
+                    </button>
+
+                </div>
+
+                <div class="feedback">
+                    <p class="feedback-en en"></p>
+                    <p class="feedback-zh zh"></p>
+                </div>
+
+                <button class="quiz-btn next-btn" onclick="showResult()" hidden>
+                    <span class="en">View Results</span>
+                    <span class="zh">查看成绩</span>
+                </button>
+
+            </div>
+            <div class="question" id="quiz-result" hidden>
+
+                <h1 class="en">Challenge Completed!</h1>
+                <h1 class="zh">挑战完成！</h1>
+
+                <h2 class="en">Your Score</h2>
+                <h2 class="zh">你的成绩</h2>
+
+                <h1 id="score"></h1>
+
+                <button class="quiz-btn" onclick="location.reload()">
+                    <span class="en">Play Again</span>
+                    <span class="zh">重新挑战</span>
+                </button>
+
+                <a href="deities.html" class="quiz-btn">
+                    <span class="en">Explore Other Deities</span>
+                    <span class="zh">探索其他神明</span>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

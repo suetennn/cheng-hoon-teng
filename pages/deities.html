@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Deities</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h2>Cheng Hoon Teng</h2>
+            <p>青云亭</p>
+        </div>
+        <div class="language">
+            <button onclick="changeLangauge('en')">English </button>
+            <button onclick="changeLanguage('zh')">中文</button>
+            <button class="" menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+        </div>
+        <nav id="dropdown-menu">
+
+            <a href="../index.html">
+                <i class="bi bi-house menu-icon"></i>
+                <span class="en">Home</span>
+                <span class="zh">首页</span>
+            </a>
+
+            <a href="deities.html">
+                <span class="menu-icon">📖</span>
+                <span class="en">Explore Deities</span>
+                <span class="zh">认识神明</span>
+            </a>
+
+            <a href="mazu-quiz.html">
+                <span class="menu-icon">🎮</span>
+                <span class="en">Interactive Games</span>
+                <span class="zh">互动游戏</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Cheng+Hoon+Teng+Temple+Melaka" target="_blank"
+                rel="noopener">
+                <img src="../images/maps.jpeg" class="menu-icon" alt="">
+                <span class="en">Google Maps</span>
+                <span class="zh">谷歌地图</span>
+            </a>
+
+            <a href="https://waze.com/ul?q=Cheng%20Hoon%20Teng%20Temple%20Melaka&navigate=yes" target="_blank"
+                rel="noopener">
+                <img src="../images/waze.jpeg" class="menu-icon" alt="">
+                <span class="en">Waze</span>
+                <span class="zh">导航</span>
+            </a>
+
+            <a href="contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">联系我们</span>
+            </a>
+
+        </nav>
+    </header>
+    <a href="../index.html" class="back-btn">
+        <span class="en">← Back to Home</span>
+        <span class="zh">返回首页</span>
+    </a>
+
+    <h1>Explore Deities</h1>
+    <h2>认识神明</h2>
+
+    <div class="deity-container">
+
+        <div class="deity-card">
+
+            <img src="../images/mazu.jpeg" alt="Mazu">
+            <h2 class="en">Mazu</h2>
+            <h2 class="zh">妈祖</h2>
+
+            <p class="en">Guardian of the Sea</p>
+            <p class="zh">海上守护神</p>
+            <a href="mazu.html" class="explore-btn">
+                <span class="en">Explore Story</span>
+                <span class="zh">探索故事</span></a>
+        </div>
+
+        <div class="deity-card">
+
+            <img src="../images/guanyin.jpeg" alt="Guan Yin" class="guanyin-img">
+
+            <h2 class="en">Guan Yin</h2>
+            <h2 class="zh">观音菩萨</h2>
+
+            <p class="en">Bodhisattva of Compassion and Wisdom</p>
+            <p class="zh">慈悲与智慧的象征</p>
+
+            <a href="guanyin.html" class="explore-btn">
+                <span class="en">Explore Story</span>
+                <span class="zh">探索故事</span>
+            </a>
+
+        </div>
+
+        <div class="deity-card">
+
+            <img src="../images/关羽.jpeg" alt="Guan Yu" class="guanyu-img">
+
+            <h2 class="en">Guan Yu</h2>
+            <h2 class="zh">关羽</h2>
+
+            <p class="en">Symbol of Loyalty and Righteousness</p>
+            <p class="zh">忠义的象征</p>
+
+            <a href="guanyu.html" class="explore-btn">
+                <span class="en">Explore Story</span>
+                <span class="zh">探索故事</span>
+            </a>
+
+        </div>
+
+        <div class="deity-card">
+
+            <img src="../images/大伯公·1.jpg" alt="Tua Pek Kong" class="tuapekkong-img">
+
+            <h2 class="en">Tua Pek Kong</h2>
+            <h2 class="zh">大伯公</h2>
+
+            <p class="en">Deity of Prosperity and Protection</p>
+            <p class="zh">财富与平安的守护神</p>
+
+            <a href="tuapekkong.html" class="explore-btn">
+                <span class="en">Explore Story</span>
+                <span class="zh">探索故事</span>
+            </a>
+
+        </div>
+    </div>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

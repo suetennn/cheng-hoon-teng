@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Cheng Hoon Teng</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h2>Cheng Hoon Teng</h2>
+            <p>青云亭</p>
+        </div>
+
+        <div class="language">
+            <button onclick="changeLanguage('en')">English</button>
+            <button onclick="changeLanguage('zh')">中文</button>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+
+        <nav id="dropdown-menu">
+
+            <a href="../index.html">
+                <span class="en">Home</span>
+                <span class="zh">首页</span>
+            </a>
+
+            <a href="deities.html">
+                <span class="en">Explore Deities</span>
+                <span class="zh">认识神明</span>
+            </a>
+
+            <a href="games.html">
+                <span class="en">Interactive Games</span>
+                <span class="zh">互动游戏</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Cheng+Hoon+Teng+Temple+Melaka" target="_blank">
+                <span class="en">Location</span>
+                <span class="zh">地点</span>
+            </a>
+
+            <a href="contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">联系我们</span>
+            </a>
+
+        </nav>
+    </header>
+    <a href="../index.html" class="back-btn">
+        <span class="en">← Back to Home</span>
+        <span class="zh">返回首页</span>
+    </a>
+    <main>
+        <section class="contact-section">
+
+            <h1 class="en">Contact Us</h1>
+            <h1 class="zh">联系我们</h1>
+
+            <div class="contact-container">
+
+                <div class="contact-card">
+                    <h2>☎</h2>
+                    <h2 class="en">Telephone</h2>
+                    <h2 class="zh">联系电话</h2>
+
+                    <p>06-282 9343</p>
+
+                    <a href="tel:+6062829343" class="contact-btn">
+                        <span class="en">Call Now</span>
+                        <span class="zh">立即联系</span>
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <h2>✉</h2>
+                    <h2 class="en">Email</h2>
+                    <h2 class="zh">电子邮件</h2>
+
+                    <p>info@chenghoonteng.org.my</p>
+
+                    <a href="mailto:info@chenghoonteng.org.my" class="contact-btn">
+                        <span class="en">Send Email</span>
+                        <span class="zh">发送邮件</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

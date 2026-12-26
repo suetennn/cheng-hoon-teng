@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheng Hoon Teng</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h2>Cheng Hoon Teng</h2>
+            <p>青云亭</p>
+        </div>
+
+        <div class="language">
+            <button onclick="changeLanguage('en')">English</button>
+            <button onclick="changeLanguage('zh')">中文</button>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+        <nav id="dropdown-menu">
+            <a href="index.html">
+                <span class="en">Home</span>
+                <span class="zh">首页</span>
+            </a>
+            <a href="pages/deities.html">
+                <span class="en">Explore Deities </span>
+                <span class="zh">认识神明</span>
+            </a>
+            <a href="pages/games.html">
+                <span class="en">Interactive Games</span>
+                <span class="zh">互动游戏</span>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cheng+Hoon+Teng+Temple+Melaka" target="_blank">
+                <span class="en">Location</span>
+                <span class="zh">地点</span>
+            </a>
+            <a href="pages/contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">联系我们</span>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1 class="en">Every deity has a story.</h1>
+            <h2 class="zh">探索青云亭的故事</h2>
+            <p class="en">Discover the stories and legends behind the deities of Cheng Hoon Teng.</p>
+            <p class="zh">探索青云亭神明背后的故事与传说</p>
+            <a href="pages/deities.html" class="start-btn">
+                <span class="en">Start Exploring</span>
+                <span class="zh">开始探索</span>
+            </a>
+            <div class="contact" id="contact">
+                <h3>Contact Us | 联系我们</h3>
+                <p>Tel: <a href="tel:+6062829343">06-282 9343</a></p>
+                <p>Email: <a href="mailto:info@chenghoonteng.org.my">info@chenghoonteng.org.my</a></p>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
